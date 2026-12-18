@@ -71,7 +71,7 @@ Additional database objects include:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/tenali28/Pharmacy-Management-System.git
+git clone https://github.com/ManviChauhan01/Pharmacy-Management-System.git
 cd Pharmacy-Management-System
 ```
 
