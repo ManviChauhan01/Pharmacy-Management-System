@@ -6,7 +6,7 @@ A full-stack Pharmacy Management System designed to simplify pharmacy operations
 
 **Live Application:** https://pharmacy-management-system-kvbe.onrender.com
 
-**GitHub Repository:** https://github.com/tenali28/Pharmacy-Management-System
+**GitHub Repository:** https://github.com/ManviChauhan01/Pharmacy-Management-System
 
 ## Project Overview
 
