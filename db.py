@@ -2,6 +2,9 @@
 import os
 import mysql.connector
 from mysql.connector import Error
+from dotenv import load_dotenv
+
+load_dotenv(override=True)
 
 
 def get_connection():
@@ -35,9 +38,9 @@ if __name__ == "__main__":
             for row in cursor.fetchall():
                 print("-", row[0])
 
-    except (Error, KeyError, ValueError):
-        print("Database connection failed. Check your environment variables and SSL configuration.")
-
+    except (Error, KeyError, ValueError) as e:
+            print("Database connection failed!")
+            print("Actual error:", repr(e))
     finally:
         if cursor is not None:
             cursor.close()
